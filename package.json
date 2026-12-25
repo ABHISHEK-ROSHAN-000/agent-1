@@ -39,29 +39,29 @@
     "bun": ">=1.4.0"
   },
   "devDependencies": {
-    "@types/bun": "1.4.4",
+    "@types/bun": "1.5.0",
     "@types/pngjs": "6.0.5",
     "@types/qrcode": "1.5.6",
     "node-pty": "1.1.0",
     "pixelmatch": "7.1.0",
-    "playwright-core": "1.65.0",
+    "playwright-core": "1.66.1",
     "pngjs": "7.0.0",
     "qrcode": "1.5.4",
-    "typescript": "7.0.2"
+    "typescript": "7.1.2"
   },
   "dependencies": {
-    "@ai-sdk/openai-compatible": "3.0.87",
-    "@clack/core": "1.0.0-alpha.1",
-    "@clack/prompts": "1.0.0-alpha.1",
+    "@ai-sdk/openai-compatible": "3.0.111",
+    "@clack/core": "1.6.0",
+    "@clack/prompts": "1.9.0",
     "@effect/sql": "0.52.1",
-    "@effect/sql-sqlite-bun": "4.1.2",
-    "@opentui/core": "0.8.4",
-    "@opentui/keymap": "0.8.4",
-    "@opentui/solid": "0.8.4",
-    "@opentunnel/client": "0.6.2",
+    "@effect/sql-sqlite-bun": "4.2.1",
+    "@opentui/core": "0.9.19",
+    "@opentui/keymap": "0.9.19",
+    "@opentui/solid": "0.9.19",
+    "@opentunnel/client": "0.7.0",
     "@silvia-odwyer/photon-node": "0.3.4",
-    "ai": "7.0.166",
-    "effect": "4.1.2",
+    "ai": "7.1.17",
+    "effect": "4.2.1",
     "solid-js": "1.9.17",
     "zod": "4.6.7"
   }
